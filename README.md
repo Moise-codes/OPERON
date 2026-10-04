@@ -1,6 +1,6 @@
 <h1 align="center">✨ Operon ✨</h1>
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+
 
 ✨ Highlights
 
